@@ -5,546 +5,541 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>AYAZ DIGITAL | Dijital Pazarlama ve Yaratıcı Ajans</title>
-<meta name="description" content="AYAZ DIGITAL - Dijital pazarlama, marka yönetimi, sosyal medya, reklam, e-ticaret ve yaratıcı içerik çözümleri.">
+<title>AYAZ DIGITAL | Markaları Geleceğe Taşıyoruz</title>
+<meta name="description" content="AYAZ DIGITAL - Dijital pazarlama, marka yönetimi, sosyal medya, reklam, e-ticaret ve yaratıcı teknoloji çözümleri.">
 <meta name="theme-color" content="#080a0f">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%23080a0f'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-weight='bold' font-size='25' fill='%236d94ff'%3EAD%3C/text%3E%3C/svg%3E">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
 <style>
 :root {
-  --bg: #080a0f;
-  --surface: #10141d;
-  --surface2: #151b27;
-  --blue: #3767ff;
-  --white: #f7f8fb;
-  --gray: #9ba5b5;
-  --border: rgba(255,255,255,.10);
+  --bg:#080a0f;
+  --surface:#10141d;
+  --surface2:#151b27;
+  --blue:#3767ff;
+  --white:#f7f8fb;
+  --gray:#9ba5b5;
+  --border:rgba(255,255,255,.10);
 }
 
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
 }
 
-html { scroll-behavior: smooth; }
+html {scroll-behavior:smooth;}
 
 body {
-  font-family: 'Inter', sans-serif;
-  background: var(--bg);
-  color: var(--white);
-  line-height: 1.6;
+  font-family:'Inter',sans-serif;
+  background:var(--bg);
+  color:var(--white);
+  line-height:1.6;
 }
 
-a { text-decoration: none; color: inherit; }
+a {text-decoration:none;color:inherit;}
 
 .container {
-  width: min(1180px, 90%);
-  margin: auto;
+  width:min(1180px,90%);
+  margin:auto;
 }
 
 header {
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  background: rgba(8,10,15,.92);
-  backdrop-filter: blur(18px);
-  border-bottom: 1px solid var(--border);
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:rgba(8,10,15,.94);
+  backdrop-filter:blur(18px);
+  border-bottom:1px solid var(--border);
 }
 
 .nav {
-  min-height: 82px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+  min-height:82px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
 }
 
 .logo {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  font-size: 20px;
-  font-weight: 900;
-  letter-spacing: 1px;
+  display:flex;
+  align-items:center;
+  gap:11px;
+  font-size:19px;
+  font-weight:900;
+  letter-spacing:1px;
+  white-space:nowrap;
 }
 
-.logo-icon {
-  width: 42px;
-  height: 42px;
-  border: 1px solid #8295bd;
-  border-radius: 10px;
-  display: grid;
-  place-items: center;
-  font-size: 19px;
-  color: white;
-}
+.logo span {color:#6490ff;}
 
-.logo span { color: #6490ff; }
+.logo-image {
+  width:43px;
+  height:43px;
+  object-fit:contain;
+  border-radius:8px;
+}
 
 .nav-links {
-  display: flex;
-  align-items: center;
-  gap: 30px;
+  display:flex;
+  align-items:center;
+  gap:27px;
 }
 
 .nav-links a {
-  color: #c1c8d4;
-  font-size: 13px;
-  transition: .3s;
+  color:#c1c8d4;
+  font-size:13px;
+  transition:.3s;
 }
 
-.nav-links a:hover { color: #6d94ff; }
+.nav-links a:hover {color:#6d94ff;}
 
-.nav-button, .primary-button {
-  display: inline-block;
-  background: var(--blue);
-  color: white;
-  padding: 13px 22px;
-  border-radius: 7px;
-  font-size: 13px;
-  font-weight: 700;
-  transition: .3s;
+.nav-button,.primary-button {
+  display:inline-block;
+  background:var(--blue);
+  color:white;
+  padding:13px 22px;
+  border-radius:7px;
+  font-size:13px;
+  font-weight:700;
+  transition:.3s;
 }
 
-.nav-button:hover, .primary-button:hover {
-  background: #214ce0;
-  transform: translateY(-2px);
+.nav-button:hover,.primary-button:hover {
+  background:#214ce0;
+  transform:translateY(-2px);
 }
 
 .menu-button {
-  display: none;
-  background: none;
-  border: 0;
-  color: white;
-  font-size: 28px;
-  cursor: pointer;
+  display:none;
+  background:none;
+  border:0;
+  color:white;
+  font-size:28px;
+  cursor:pointer;
 }
 
 /* HERO */
 
 .hero {
-  padding: 120px 0 100px;
-  position: relative;
-  overflow: hidden;
+  padding:120px 0 100px;
+  position:relative;
+  overflow:hidden;
   background:
-    radial-gradient(ellipse at 80% 20%, rgba(55,103,255,.18), transparent 40%),
-    radial-gradient(ellipse at 10% 80%, rgba(55,103,255,.09), transparent 35%);
+    radial-gradient(ellipse at 80% 20%,rgba(55,103,255,.18),transparent 40%),
+    radial-gradient(ellipse at 10% 80%,rgba(55,103,255,.09),transparent 35%);
 }
 
-.hero-content { max-width: 850px; }
+.hero-content {max-width:850px;}
 
 .eyebrow {
-  color: #80a0ff;
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 3px;
-  text-transform: uppercase;
-  margin-bottom: 25px;
+  color:#80a0ff;
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:3px;
+  margin-bottom:25px;
 }
 
 .hero h1 {
-  font-size: clamp(42px, 7vw, 82px);
-  line-height: 1.06;
-  letter-spacing: -4px;
-  font-weight: 900;
-  margin-bottom: 25px;
+  font-size:clamp(42px,7vw,82px);
+  line-height:1.06;
+  letter-spacing:-4px;
+  font-weight:900;
+  margin-bottom:25px;
 }
 
-.hero h1 span {
-  color: #6086ff;
-}
+.hero h1 span {color:#6086ff;}
 
 .hero p {
-  max-width: 620px;
-  color: var(--gray);
-  font-size: 17px;
-  margin-bottom: 35px;
+  max-width:620px;
+  color:var(--gray);
+  font-size:17px;
+  margin-bottom:35px;
 }
 
 .hero-buttons {
-  display: flex;
-  gap: 14px;
-  flex-wrap: wrap;
+  display:flex;
+  gap:14px;
+  flex-wrap:wrap;
 }
 
 .secondary-button {
-  display: inline-block;
-  border: 1px solid #596273;
-  padding: 13px 22px;
-  border-radius: 7px;
-  font-size: 13px;
-  font-weight: 700;
-  transition: .3s;
+  display:inline-block;
+  border:1px solid #596273;
+  padding:13px 22px;
+  border-radius:7px;
+  font-size:13px;
+  font-weight:700;
+  transition:.3s;
 }
 
 .secondary-button:hover {
-  border-color: #6c91ff;
-  color: #83a2ff;
+  border-color:#6c91ff;
+  color:#83a2ff;
 }
 
 /* INTRO */
 
 .intro {
-  padding: 35px 0;
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
+  padding:35px 0;
+  border-top:1px solid var(--border);
+  border-bottom:1px solid var(--border);
 }
 
 .intro-inner {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px;
-  flex-wrap: wrap;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+  flex-wrap:wrap;
 }
 
 .intro-inner p {
-  color: var(--gray);
-  font-size: 13px;
-  letter-spacing: 1px;
+  color:var(--gray);
+  font-size:13px;
+  letter-spacing:1px;
 }
 
 /* GENERAL */
 
-section { padding: 100px 0; }
+section {padding:100px 0;}
 
 .section-label {
-  color: #7094ff;
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 3px;
-  margin-bottom: 15px;
+  color:#7094ff;
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:3px;
+  margin-bottom:15px;
 }
 
 .section-title {
-  font-size: clamp(30px, 4vw, 48px);
-  line-height: 1.15;
-  letter-spacing: -1.5px;
-  margin-bottom: 18px;
+  font-size:clamp(30px,4vw,48px);
+  line-height:1.15;
+  letter-spacing:-1.5px;
+  margin-bottom:18px;
 }
 
 .section-description {
-  max-width: 650px;
-  color: var(--gray);
-  font-size: 15px;
+  max-width:650px;
+  color:var(--gray);
+  font-size:15px;
 }
 
 /* ABOUT */
 
 .about-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 70px;
-  align-items: center;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:70px;
+  align-items:center;
 }
 
 .about-visual {
-  min-height: 350px;
-  border: 1px solid var(--border);
-  border-radius: 16px;
+  min-height:350px;
+  border:1px solid var(--border);
+  border-radius:16px;
   background:
-    radial-gradient(circle at 50% 50%, rgba(55,103,255,.35), transparent 48%),
+    radial-gradient(circle at 50% 50%,rgba(55,103,255,.25),transparent 48%),
     linear-gradient(145deg,#171e2c,#0c1018);
-  display: grid;
-  place-items: center;
+  display:grid;
+  place-items:center;
+  padding:35px;
 }
 
-.about-visual strong {
-  font-size: clamp(65px, 10vw, 115px);
-  font-weight: 900;
-  letter-spacing: -10px;
-  color: #e7eaf1;
-  text-shadow: 0 0 45px rgba(55,103,255,.5);
+.about-visual img {
+  width:min(75%,300px);
+  max-height:250px;
+  object-fit:contain;
 }
 
 .about-text p {
-  color: var(--gray);
-  margin-bottom: 18px;
-  font-size: 15px;
+  color:var(--gray);
+  margin-bottom:18px;
+  font-size:15px;
 }
 
 /* SERVICES */
 
-.services { background: #0d111a; }
+.services {background:#0d111a;}
 
 .services-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
-  margin-top: 45px;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+  margin-top:45px;
 }
 
 .service-card {
-  padding: 30px;
-  min-height: 230px;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  transition: .3s;
+  padding:30px;
+  min-height:230px;
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:12px;
+  transition:.3s;
 }
 
 .service-card:hover {
-  transform: translateY(-6px);
-  border-color: #4e73e5;
-  background: #141b2a;
+  transform:translateY(-6px);
+  border-color:#4e73e5;
+  background:#141b2a;
 }
 
 .service-number {
-  color: #7094ff;
-  font-size: 13px;
-  font-weight: 800;
+  color:#7094ff;
+  font-size:13px;
+  font-weight:800;
 }
 
 .service-card h3 {
-  font-size: 20px;
-  margin: 24px 0 12px;
+  font-size:20px;
+  margin:24px 0 12px;
 }
 
 .service-card p {
-  color: var(--gray);
-  font-size: 13px;
+  color:var(--gray);
+  font-size:13px;
 }
 
 .service-card a {
-  display: inline-block;
-  margin-top: 20px;
-  color: #82a0ff;
-  font-size: 12px;
-  font-weight: 700;
+  display:inline-block;
+  margin-top:20px;
+  color:#82a0ff;
+  font-size:12px;
+  font-weight:700;
 }
 
 /* PROCESS */
 
 .process-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 18px;
-  margin-top: 40px;
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:18px;
+  margin-top:40px;
 }
 
 .process-card {
-  border-top: 2px solid #3767ff;
-  padding: 24px 10px 10px;
+  border-top:2px solid #3767ff;
+  padding:24px 10px 10px;
 }
 
 .process-card strong {
-  font-size: 30px;
-  color: #6e91ff;
+  font-size:30px;
+  color:#6e91ff;
 }
 
 .process-card h3 {
-  margin: 15px 0 8px;
-  font-size: 17px;
+  margin:15px 0 8px;
+  font-size:17px;
 }
 
 .process-card p {
-  color: var(--gray);
-  font-size: 13px;
+  color:var(--gray);
+  font-size:13px;
 }
 
 /* PORTFOLIO */
 
-.portfolio { background: #0d111a; }
+.portfolio {background:#0d111a;}
 
 .portfolio-grid {
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 18px;
-  margin-top: 40px;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+  margin-top:40px;
 }
 
 .portfolio-card {
-  min-height: 220px;
-  padding: 25px;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  background: linear-gradient(140deg,#1b2948,#10141d 75%);
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
+  min-height:220px;
+  padding:25px;
+  border:1px solid var(--border);
+  border-radius:12px;
+  background:linear-gradient(140deg,#1b2948,#10141d 75%);
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
 }
 
 .portfolio-card:nth-child(2) {
-  background: linear-gradient(140deg,#26344d,#10141d 75%);
+  background:linear-gradient(140deg,#26344d,#10141d 75%);
 }
 
 .portfolio-card:nth-child(3) {
-  background: linear-gradient(140deg,#26305c,#10141d 75%);
+  background:linear-gradient(140deg,#26305c,#10141d 75%);
 }
 
 .portfolio-card span {
-  color: #9bb2ff;
-  font-size: 11px;
-  letter-spacing: 2px;
+  color:#9bb2ff;
+  font-size:11px;
+  letter-spacing:2px;
 }
 
 .portfolio-card h3 {
-  font-size: 21px;
-  margin-top: 8px;
+  font-size:21px;
+  margin-top:8px;
 }
 
 /* CTA */
 
 .cta {
-  padding: 75px 0;
-  text-align: center;
-  background:
-    radial-gradient(ellipse at center,rgba(55,103,255,.22),transparent 65%);
+  padding:75px 0;
+  text-align:center;
+  background:radial-gradient(ellipse at center,rgba(55,103,255,.22),transparent 65%);
 }
 
 .cta h2 {
-  font-size: clamp(32px,5vw,55px);
-  line-height: 1.15;
-  margin-bottom: 18px;
+  font-size:clamp(32px,5vw,55px);
+  line-height:1.15;
+  margin-bottom:18px;
 }
 
 .cta p {
-  color: var(--gray);
-  margin-bottom: 28px;
+  color:var(--gray);
+  margin-bottom:28px;
 }
 
 /* FAQ */
 
 .faq-list {
-  margin-top: 35px;
-  max-width: 850px;
+  margin-top:35px;
+  max-width:850px;
 }
 
 details {
-  border-bottom: 1px solid var(--border);
-  padding: 22px 0;
+  border-bottom:1px solid var(--border);
+  padding:22px 0;
 }
 
 summary {
-  cursor: pointer;
-  font-weight: 700;
-  font-size: 15px;
+  cursor:pointer;
+  font-weight:700;
+  font-size:15px;
 }
 
 details p {
-  color: var(--gray);
-  padding-top: 15px;
-  font-size: 14px;
+  color:var(--gray);
+  padding-top:15px;
+  font-size:14px;
 }
 
 /* CONTACT */
 
 .contact-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 50px;
-  margin-top: 40px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:50px;
+  margin-top:40px;
 }
 
 .contact-info p {
-  color: var(--gray);
-  margin-bottom: 18px;
+  color:var(--gray);
+  margin:15px 0;
+}
+
+.contact-info a {
+  color:#8ba6ff;
 }
 
 .contact-form {
-  display: grid;
-  gap: 13px;
+  display:grid;
+  gap:13px;
 }
 
 .contact-form input,
 .contact-form textarea {
-  width: 100%;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 7px;
-  padding: 15px;
-  color: white;
-  font-family: inherit;
-  outline: none;
+  width:100%;
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:7px;
+  padding:15px;
+  color:white;
+  font-family:inherit;
+  outline:none;
 }
 
 .contact-form input:focus,
 .contact-form textarea:focus {
-  border-color: #5278ff;
+  border-color:#5278ff;
 }
 
 .contact-form textarea {
-  min-height: 130px;
-  resize: vertical;
+  min-height:130px;
+  resize:vertical;
 }
 
 .contact-form button {
-  border: 0;
-  cursor: pointer;
-  font-family: inherit;
+  border:0;
+  cursor:pointer;
+  font-family:inherit;
 }
 
 .form-note {
-  color: var(--gray);
-  font-size: 12px;
+  color:var(--gray);
+  font-size:12px;
 }
 
 /* FOOTER */
 
 footer {
-  border-top: 1px solid var(--border);
-  padding: 35px 0;
-  background: #06080c;
+  border-top:1px solid var(--border);
+  padding:35px 0;
+  background:#06080c;
 }
 
 .footer-inner {
-  display: flex;
-  justify-content: space-between;
-  gap: 20px;
-  flex-wrap: wrap;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+  flex-wrap:wrap;
 }
 
 footer p {
-  color: var(--gray);
-  font-size: 12px;
-}
-
-footer a {
-  color: #8ba6ff;
+  color:var(--gray);
+  font-size:12px;
 }
 
 /* MOBILE */
 
 @media(max-width:850px) {
   .nav-links {
-    display: none;
-    position: absolute;
-    top: 82px;
-    left: 0;
-    width: 100%;
-    background: #0b0e15;
-    padding: 25px 5%;
-    flex-direction: column;
-    align-items: flex-start;
-    border-bottom: 1px solid var(--border);
+    display:none;
+    position:absolute;
+    top:82px;
+    left:0;
+    width:100%;
+    background:#0b0e15;
+    padding:25px 5%;
+    flex-direction:column;
+    align-items:flex-start;
+    border-bottom:1px solid var(--border);
   }
 
-  .nav-links.active { display: flex; }
-  .menu-button { display: block; }
-  .nav-button { display: none; }
+  .nav-links.active {display:flex;}
+  .menu-button {display:block;}
+  .nav-button {display:none;}
 
-  .about-grid,
-  .contact-grid { grid-template-columns: 1fr; }
+  .about-grid,.contact-grid {grid-template-columns:1fr;}
+  .services-grid {grid-template-columns:repeat(2,1fr);}
+  .process-grid {grid-template-columns:repeat(2,1fr);}
+  .portfolio-grid {grid-template-columns:repeat(2,1fr);}
 
-  .services-grid { grid-template-columns: repeat(2,1fr); }
-  .process-grid { grid-template-columns: repeat(2,1fr); }
-  .portfolio-grid { grid-template-columns: repeat(2,1fr); }
-
-  .hero { padding: 90px 0 75px; }
+  .hero {padding:90px 0 75px;}
 }
 
 @media(max-width:550px) {
-  section { padding: 70px 0; }
+  section {padding:70px 0;}
 
   .services-grid,
   .process-grid,
-  .portfolio-grid { grid-template-columns: 1fr; }
+  .portfolio-grid {grid-template-columns:1fr;}
 
-  .hero h1 { letter-spacing: -2px; }
-  .hero p { font-size: 15px; }
-  .about-visual { min-height: 240px; }
+  .hero h1 {letter-spacing:-2px;}
+  .hero p {font-size:15px;}
+  .about-visual {min-height:240px;}
+  .logo {font-size:16px;}
+  .logo-image {width:37px;height:37px;}
 }
 </style>
 </head>
@@ -553,12 +548,16 @@ footer a {
 
 <header>
   <div class="container nav">
+
     <a href="#anasayfa" class="logo">
-      <div class="logo-icon">AD</div>
+      <img class="logo-image"
+      src="https://raw.githubusercontent.com/emoayzz-boop/ayaz-digital/main/Ayaz%20Digital%20Chrome%20Monogram%20Logo.png"
+      alt="AYAZ DIGITAL AD Logo">
       AYAZ <span>DIGITAL</span>
     </a>
 
-    <button class="menu-button" id="menuButton" aria-label="Menüyü aç">☰</button>
+    <button class="menu-button" id="menuButton"
+    aria-label="Menüyü aç" aria-expanded="false">☰</button>
 
     <nav class="nav-links" id="navLinks">
       <a href="#anasayfa">Ana Sayfa</a>
@@ -569,6 +568,7 @@ footer a {
     </nav>
 
     <a href="#iletisim" class="nav-button">Bizimle İletişime Geç</a>
+
   </div>
 </header>
 
@@ -576,7 +576,8 @@ footer a {
 
 <section class="hero" id="anasayfa">
   <div class="container hero-content">
-    <div class="eyebrow">Digital Marketing & Creative Agency</div>
+
+    <div class="eyebrow">DIGITAL MARKETING & CREATIVE AGENCY</div>
 
     <h1>
       Markaları<br>
@@ -592,6 +593,7 @@ footer a {
       <a href="#hizmetler" class="primary-button">Hizmetlerimizi Keşfet →</a>
       <a href="#hakkimizda" class="secondary-button">Bizi Tanıyın</a>
     </div>
+
   </div>
 </section>
 
@@ -608,10 +610,13 @@ footer a {
   <div class="container about-grid">
 
     <div class="about-visual">
-      <strong>AD.</strong>
+      <img
+      src="https://raw.githubusercontent.com/emoayzz-boop/ayaz-digital/main/Ayaz%20Digital%20Chrome%20Monogram%20Logo.png"
+      alt="AYAZ DIGITAL krom AD monogram logosu">
     </div>
 
     <div class="about-text">
+
       <div class="section-label">AYAZ DIGITAL HAKKINDA</div>
 
       <h2 class="section-title">
@@ -632,8 +637,8 @@ footer a {
       </p>
 
       <a href="#iletisim" class="primary-button">İletişime Geç →</a>
-    </div>
 
+    </div>
   </div>
 </section>
 
@@ -642,6 +647,7 @@ footer a {
 
     <div class="section-label">HİZMETLERİMİZ</div>
     <h2 class="section-title">Markanız için dijital çözümler.</h2>
+
     <p class="section-description">
       Bir markanın dijital yolculuğundaki farklı ihtiyaçları
       tek bir hizmet çatısı altında ele alıyoruz.
@@ -743,6 +749,7 @@ footer a {
     </p>
 
     <div class="portfolio-grid">
+
       <div class="portfolio-card">
         <span>CREATIVE PROJECT</span>
         <h3>Marka Kimliği</h3>
@@ -757,22 +764,28 @@ footer a {
         <span>MEDIA PROJECT</span>
         <h3>İçerik Dünyası</h3>
       </div>
-    </div>
 
+    </div>
   </div>
 </section>
 
 <section class="cta">
   <div class="container">
+
     <div class="section-label">BİRLİKTE ÜRETELİM</div>
+
     <h2>Markanızın hikâyesi<br>burada başlasın.</h2>
+
     <p>Yeni fikirler ve yaratıcı projeler için bizimle iletişime geçin.</p>
+
     <a href="#iletisim" class="primary-button">İletişime Geç →</a>
+
   </div>
 </section>
 
 <section>
   <div class="container">
+
     <div class="section-label">MERAK EDİLENLER</div>
     <h2 class="section-title">Sıkça sorulan sorular.</h2>
 
@@ -790,7 +803,7 @@ footer a {
 
       <details>
         <summary>AYAZ DIGITAL ile nasıl iletişime geçebilirim?</summary>
-        <p>İletişim bölümündeki form üzerinden mesaj bırakabilirsiniz. Formun çalışması için ayrıca bir e-posta veya form servisi bağlantısı kurulmalıdır.</p>
+        <p>İletişim bölümündeki form üzerinden mesajınızı hazırlayabilirsiniz. Gönderim için e-posta hesabınızın kurulmuş olması gerekir.</p>
       </details>
 
     </div>
@@ -806,24 +819,43 @@ footer a {
     <div class="contact-grid">
 
       <div class="contact-info">
+
         <h3>AYAZ DIGITAL</h3>
+
         <p>
           Dijital dünyada yaratıcı fikirler ve yeni projeler
           için iletişim kurabilirsiniz.
         </p>
+
         <p>Türkiye</p>
+
         <p>Markaları Geleceğe Taşıyoruz.</p>
+
+        <p>
+          E-posta:
+          <a href="mailto:info@ayazdigital.com">info@ayazdigital.com</a>
+        </p>
+
       </div>
 
       <form class="contact-form" id="contactForm">
-        <input type="text" placeholder="Adınız" required>
-        <input type="email" placeholder="E-posta adresiniz" required>
-        <input type="text" placeholder="Konu">
-        <textarea placeholder="Mesajınız" required></textarea>
-        <button type="submit" class="primary-button">Mesajı Hazırla →</button>
+
+        <input type="text" id="name" placeholder="Adınız" required>
+
+        <input type="email" id="email" placeholder="E-posta adresiniz" required>
+
+        <input type="text" id="subject" placeholder="Konu">
+
+        <textarea id="message" placeholder="Mesajınız" required></textarea>
+
+        <button type="submit" class="primary-button">
+          Mesajı Hazırla →
+        </button>
+
         <p class="form-note">
-          Gönder butonu e-posta uygulamanızda taslak oluşturur.
+          Mesajınız e-posta uygulamanızda hazırlanacaktır.
         </p>
+
       </form>
 
     </div>
@@ -834,13 +866,18 @@ footer a {
 
 <footer>
   <div class="container footer-inner">
-    <div class="logo">
-      <div class="logo-icon">AD</div>
+
+    <a href="#anasayfa" class="logo">
+      <img class="logo-image"
+      src="https://raw.githubusercontent.com/emoayzz-boop/ayaz-digital/main/Ayaz%20Digital%20Chrome%20Monogram%20Logo.png"
+      alt="AYAZ DIGITAL Logo">
       AYAZ <span>DIGITAL</span>
-    </div>
+    </a>
 
     <p>© 2026 AYAZ DIGITAL. Tüm hakları saklıdır.</p>
+
     <p>Markaları Geleceğe Taşıyoruz.</p>
+
   </div>
 </footer>
 
@@ -849,31 +886,44 @@ const menuButton = document.getElementById("menuButton");
 const navLinks = document.getElementById("navLinks");
 
 menuButton.addEventListener("click", () => {
-  navLinks.classList.toggle("active");
+  const isOpen = navLinks.classList.toggle("active");
+  menuButton.setAttribute("aria-expanded", isOpen);
+  menuButton.textContent = isOpen ? "×" : "☰";
 });
 
 document.querySelectorAll(".nav-links a").forEach(link => {
   link.addEventListener("click", () => {
     navLinks.classList.remove("active");
+    menuButton.setAttribute("aria-expanded", "false");
+    menuButton.textContent = "☰";
   });
+});
+
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape") {
+    navLinks.classList.remove("active");
+    menuButton.setAttribute("aria-expanded", "false");
+    menuButton.textContent = "☰";
+  }
 });
 
 document.getElementById("contactForm").addEventListener("submit", function(e) {
   e.preventDefault();
 
-  const fields = this.querySelectorAll("input, textarea");
-  const name = fields[0].value;
-  const email = fields[1].value;
-  const subject = fields[2].value || "AYAZ DIGITAL iletişim";
-  const message = fields[3].value;
+  const name = document.getElementById("name").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const subject = document.getElementById("subject").value.trim() || "AYAZ DIGITAL iletişim";
+  const message = document.getElementById("message").value.trim();
 
   const body =
     "Ad: " + name +
     "\nE-posta: " + email +
-    "\nMesaj: " + message;
+    "\n\nMesaj:\n" + message;
+
+  const recipient = "info@ayazdigital.com";
 
   const mailto =
-    "mailto:BURAYA_GERCEK_EPOSTA_ADRESI_YAZ" +
+    "mailto:" + recipient +
     "?subject=" + encodeURIComponent(subject) +
     "&body=" + encodeURIComponent(body);
 
